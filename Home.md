@@ -81,6 +81,18 @@ By writing binary counter values to the Serial Monitor these were able to be che
 
 ## Conclusion
 
+Part A involved implementation of a very simple RTOS program for flashing four different LED outputs connected to an Arduino UNO R3 microcontroller.
+
+Part B involved implementation of a more advanced program featuring:
+1. A rolling 8-bit binary counter.
+2. Writing of binary counter values to a global variable.
+3. Use of MutEx semaphores for check-in and check-out access to the global variable.
+4. Writing of the binary counter values to an 8x LED output array.
+5. Freeze / hold of displayed LED output statuses when button is held down.
+
+Implementation of Part B in particular proved to be a very helpful exercise. This is because it became immediately clear how the use of RTOS tasks and semaphores would have been useful in past microcontroller projects as well as how helpful their usage is likely to be in future projects.
+
+
 ## List of Figures
 **All photographs, diagrams and screenshots are by the author unless otherwise indicated.**
 
