@@ -6,7 +6,9 @@
 
 ## [Methodology     ](#methodology) ##
 
-## [Version 0.500 Pre-release ](#version-0500-pre-release) ##
+## [Part A - RTOS with an Arduino MCU ](#version-0500-pre-release) ##
+
+## [Part B - RTOS with a Binary Counter ](#version-0500-pre-release) ##
 
 ## [Cloud Services     ](#cloud-services) ##
 
