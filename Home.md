@@ -111,13 +111,13 @@ Additional resources about RTOS for further study:
 #### Using a RTOS
 https://www.youtube.com/watch?v=bOFMXuoc5kE
 
-### What is a RTOS and how do we use it?
+#### What is a RTOS and how do we use it?
 https://www.youtube.com/watch?v=oWmTJdYYRTg
 
-### Microchip explanation of pre-emption in RTOS
+#### Microchip explanation of pre-emption in RTOS
 https://www.youtube.com/watch?v=rYeqygKAZoM
 
-### Concurrency in RTOS
+#### Concurrency in RTOS
 https://www.youtube.com/watch?v=iKtvNJQoCNw
 
 
