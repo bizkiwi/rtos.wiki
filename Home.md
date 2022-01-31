@@ -62,7 +62,13 @@ While the Requirements Document specified use of a Messaging Queue permission wa
 
 ## Cloud Services
 
+N/A
+
+
 ## Integrations
+
+N/A
+
 
 ## Features Wish List
 
@@ -70,6 +76,9 @@ Part B could potentially be improved through substitution of the LED array with 
 
 
 ## Changes Log
+
+N/A
+
 
 ## Parts List
 
