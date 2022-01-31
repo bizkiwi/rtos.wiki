@@ -26,4 +26,6 @@
 
 ## [Conclusion     ](#conclusion) ##
 
+## [List of Figures     ](#list-of-figures) ##
+
 ## [References     ](#references) ##
