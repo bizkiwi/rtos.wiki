@@ -74,6 +74,11 @@ While the Requirements Document specified use of a Messaging Queue permission wa
 
 ## Testing
 
+Early testing was found to have somewhat unpredictable results. However, debugging was assisted by writing status and data values to the Serial Monitor. Serial port access was required to be either restricted to a single task to enable reliable functioning. Alternatively, use of semaphores to check-in and check-out control of the serial port would provide reliable functioning.
+
+By writing binary counter values to the Serial Monitor these were able to be checked with the status of the LED’s. When the momentary push button was held down the LED values would freeze thus enabling their status to be cross-checked with the values written to the Serial Monitor. This was helpful for checking which LED’s were assigned to the Least Significant Bit (LSB) and Most Significant Bit (MSB) of the binary counter.
+
+
 ## Conclusion
 
 ## List of Figures
