@@ -52,7 +52,13 @@ While the Requirements Document specified use of a Messaging Queue permission wa
 
 ## Part A - RTOS with an Arduino MCU
 
+![Part A - Designed and Implemented Circuits](https://github.com/bizkiwi/rtos/blob/main/docs/rtos-part-a-designed-and-implemented-circuits.jpg)
+
+
 ## Part B - RTOS with a Binary Counter
+
+![Part B - Designed and Implemented Circuits](https://github.com/bizkiwi/rtos/blob/main/docs/rtos-part-b-designed-and-implemented-circuits.jpg)
+
 
 ## Cloud Services
 
