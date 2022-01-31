@@ -120,7 +120,7 @@ Implementation of Part B in particular proved to be a very helpful exercise. Thi
 
 
 ## Resources
-Additional resources about RTOS for further study:
+**Additional resources about RTOS for further study:**
 
 #### Using a RTOS
 https://www.youtube.com/watch?v=bOFMXuoc5kE
@@ -134,8 +134,8 @@ https://www.youtube.com/watch?v=rYeqygKAZoM
 #### Concurrency in RTOS
 https://www.youtube.com/watch?v=iKtvNJQoCNw
 
-
-## Resources
+FREE RTOS ATmega328
+https://www.idreammicro.com/post/FreeRTOS-sur-ATmega328
 
 
 ## List of Figures
