@@ -109,16 +109,16 @@ Implementation of Part B in particular proved to be a very helpful exercise. Thi
 Additional resources about RTOS for further study:
 
 ### Using a RTOS
-[Using a RTOS](https://www.youtube.com/watch?v=bOFMXuoc5kE)
+(https://www.youtube.com/watch?v=bOFMXuoc5kE)
 
 ### What is a RTOS and how do we use it?
-[What is a RTOS and how do we use it?](https://www.youtube.com/watch?v=oWmTJdYYRTg)
+(https://www.youtube.com/watch?v=oWmTJdYYRTg)
 
 ### Microchip explanation of pre-emption in RTOS
-[Microchip explanation of pre-emption in RTOS](https://www.youtube.com/watch?v=rYeqygKAZoM)
+(https://www.youtube.com/watch?v=rYeqygKAZoM)
 
 ### Concurrency in RTOS
-[Concurrency in RTOS](https://www.youtube.com/watch?v=iKtvNJQoCNw)
+(https://www.youtube.com/watch?v=iKtvNJQoCNw)
 
 
 ## List of Figures
