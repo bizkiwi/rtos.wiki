@@ -81,8 +81,22 @@ N/A
 
 
 ## Parts List
+**The following items are required to complete Part A and Part B of this project:**
+* PC
+* Arduino UNO R3 or compatible clone
+* USB cable
+* Protoboard
+* 9 x Red LED's
+* 9 x 330 ohm current limiting resistors
+* 1 x 10kohm resistor
+* Momentary push button switch
+* Connecting wire
+
 
 ## Getting Started
+
+Before starting, read the original **[Project Report](https://drive.google.com/file/d/14ZFwCNhBzzik-5bx3LoX8vmQM9fYL0un/view?usp=sharing)** to access more complete documentation than this Wiki otherwise provides.
+
 
 ## Testing
 
@@ -126,5 +140,6 @@ https://www.youtube.com/watch?v=iKtvNJQoCNw
 
 
 ## References
+**While this wiki provides a project summary, the complete original documentation is available in Adobe PDF format below:**
 
 **[Project Report](https://drive.google.com/file/d/14ZFwCNhBzzik-5bx3LoX8vmQM9fYL0un/view?usp=sharing)** (~8MB PDF, 21 pages)
