@@ -45,6 +45,11 @@ While the Requirements Document specified use of a Messaging Queue permission wa
 
 ## Methodology
 
+![Part A - Design Methodology](https://github.com/bizkiwi/rtos/blob/main/docs/part-a-design-methodology.jpg)
+
+![Part B - Design Methodology](https://github.com/bizkiwi/rtos/blob/main/docs/part-b-design-methodology.jpg)
+
+
 ## Part A - RTOS with an Arduino MCU
 
 ## Part B - RTOS with a Binary Counter
