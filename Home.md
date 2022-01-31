@@ -70,6 +70,10 @@ While the Requirements Document specified use of a Messaging Queue permission wa
 
 ## Conclusion
 
+## List of Figures
+**All photographs, diagrams and screenshots are by the author unless otherwise indicated.**
+
+
 ## References
 
 **[Project Report](https://drive.google.com/file/d/14ZFwCNhBzzik-5bx3LoX8vmQM9fYL0un/view?usp=sharing)** (~8MB PDF, 21 pages)
