@@ -12,23 +12,20 @@ The objective of this assignment is to learn to implement code for microcontroll
 
 
 ## Requirements
-**The following generalised excerpts were taken from the requirements document:
-“Use a RTOS to implement the following programs, the choice of MCU and RTOS is left for the student to decide upon, available are the Arduino DUE (Arm7 cortex M3), PIC16f and 18F series MCUs and Arduino UNO (AVR328).”**
+**"Use a RTOS to implement the following programs, the choice of MCU and RTOS is left for the student to decide upon, available are the Arduino DUE (Arm7 cortex M3), PIC16f and 18F series MCUs and Arduino UNO (AVR328)."**
 
 
 ## Part A: Simple RTOS with Arduino (Program 1)
 
 ### Requirements
-The requirements document specifies a simple microcontroller program be implemented with four tasks, each of which drives a single LED output flashing at a different frequency.
-
-**“Four LEDs are connected to the lower half of PORTB on the microcontroller.**
+A simple microcontroller program must be implemented with four tasks, each of which drives a single LED output flashing at a different frequency.
+**"Four LEDs are connected to the lower half of PORTB on the microcontroller.**
 **The software consists of four tasks, where each task flashes an LED at a different rate:**
 **task_B0, flashes the LED connected to port RB0 at a rate of 250ms.**
 **task_B1, flashes the LED connected to port RB1 at a rate of 500ms.**
 **task_B2, flashes the LED connected to port RB2 once a second.**
 **task_B3, flashes the LED connected to port RB3 once every two seconds.**
-
-**PORTB pins RB0–RB3 are connected to the LEDs through current limiting resistors.”**
+**PORTB pins RB0–RB3 are connected to the LEDs through current limiting resistors."**
 
 ![Part A - Designed and Implemented Circuits](https://github.com/bizkiwi/rtos/blob/main/docs/rtos-part-a-designed-and-implemented-circuits.jpg)
 
@@ -39,15 +36,13 @@ The requirements document specifies a simple microcontroller program be implemen
 ## Part B: RTOS with Binary Counter (Program 2)
 
 ### Requirements
-**“In this slightly more complex RTOS project is undertaken, a random number between 0 and 255 is generated. Eight LEDs are connected to PORTB on the microcontroller. In addition, a push-button switch is connected to bit 0 of PORTD (RD0), and an LED is connected to bit 7 of PORTD (RD7).**
+A microcontroller program must be implemented with three tasks. 
 
+**"In this slightly more complex RTOS project a random number between 0 and 255 is generated. Eight LEDs are connected to PORTB on the microcontroller. In addition, a push-button switch is connected to bit 0 of PORTD (RD0), and an LED is connected to bit 7 of PORTD (RD7).**
 **Three tasks are used in this project: Live, Generator, and Display.**
-
 **_Task Live runs every 200ms and flashes the LED on port pin RD7 to indicate that the system is working.**
 **_Task Generator increments a variable from 0 to 255 continuously and checks the status of the push-button switch. When the push-button switch is pressed, the value of the current count is sent to task Display using a messaging queue.**
-**_Task Display reads the number from the message queue and sends the received byte to the LEDs connected to PORTB. Thus, the LEDs display a random pattern every time the push button is pressed. The microcontroller is operated from a 20MHz crystal.”**
-
-The requirements document specifies a microcontroller program be implemented with three tasks. 
+**_Task Display reads the number from the message queue and sends the received byte to the LEDs connected to PORTB. Thus, the LEDs display a random pattern every time the push button is pressed. The microcontroller is operated from a 20MHz crystal."**
 
 While the Requirements Document specified use of a Messaging Queue permission was also given to instead make use of semaphores to check-in and check-out access to resources shared between program tasks. Use of semaphores was the option implemented.
 ![Part B - Designed and Implemented Circuits](https://github.com/bizkiwi/rtos/blob/main/docs/rtos-part-b-designed-and-implemented-circuits.jpg)
