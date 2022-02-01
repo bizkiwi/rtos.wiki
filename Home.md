@@ -12,7 +12,6 @@ The objective of this assignment is to learn to implement code for microcontroll
 
 
 ## Requirements
-
 The following generalised excerpts were taken from the requirements document:
 **“Use a RTOS to implement the following programs, the choice of MCU and RTOS is left for the student to decide upon, available are the Arduino DUE (Arm7 cortex M3), PIC16f and 18F series MCUs and Arduino UNO (AVR328).”**
 
@@ -26,7 +25,7 @@ The following generalised excerpts were taken from the requirements document:
 ## Part A: Simple RTOS (Program 1)
 ![Part A - Designed and Implemented Circuits](https://github.com/bizkiwi/rtos/blob/main/docs/rtos-part-a-designed-and-implemented-circuits.jpg)
 
-## Requirements
+### Requirements
 The requirements document specifies a simple microcontroller program be implemented with four tasks, each of which drives a single LED output flashing at a different frequency.
 
 **“Four LEDs are connected to the lower half of PORTB on the microcontroller.**
@@ -38,14 +37,14 @@ The requirements document specifies a simple microcontroller program be implemen
 
 **PORTB pins RB0–RB3 are connected to the LEDs through current limiting resistors.”**
 
-## Methodology
+### Methodology
 ![Part A - Design Methodology](https://github.com/bizkiwi/rtos/blob/main/docs/part-a-design-methodology.jpg)
 
 
 ## Part B - RTOS with a Binary Counter (Program 2)
 ![Part B - Designed and Implemented Circuits](https://github.com/bizkiwi/rtos/blob/main/docs/rtos-part-b-designed-and-implemented-circuits.jpg)
 
-## Requirements
+### Requirements
 **“In this slightly more complex RTOS project is undertaken, a random number between 0 and 255 is generated. Eight LEDs are connected to PORTB on the microcontroller. In addition, a push-button switch is connected to bit 0 of PORTD (RD0), and an LED is connected to bit 7 of PORTD (RD7).**
 
 **Three tasks are used in this project: Live, Generator, and Display.**
@@ -58,7 +57,7 @@ The requirements document specifies a microcontroller program be implemented wit
 
 While the Requirements Document specified use of a Messaging Queue permission was also given to instead make use of semaphores to check-in and check-out access to resources shared between program tasks. Use of semaphores was the option implemented.
 
-## Methodology
+### Methodology
 ![Part B - Design Methodology](https://github.com/bizkiwi/rtos/blob/main/docs/part-b-design-methodology.jpg)
 
 
