@@ -36,7 +36,7 @@ The requirements document specifies a simple microcontroller program be implemen
 ![Part A - Design Methodology](https://github.com/bizkiwi/rtos/blob/main/docs/part-a-design-methodology.jpg)
 
 
-## Part B - RTOS with a Binary Counter (Program 2)
+## Part B: RTOS with Binary Counter (Program 2)
 
 ### Requirements
 **“In this slightly more complex RTOS project is undertaken, a random number between 0 and 255 is generated. Eight LEDs are connected to PORTB on the microcontroller. In addition, a push-button switch is connected to bit 0 of PORTD (RD0), and an LED is connected to bit 7 of PORTD (RD7).**
