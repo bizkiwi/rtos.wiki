@@ -10,15 +10,15 @@
 
 ## [Part A - RTOS with an Arduino MCU ](#part-a---rtos-with-an-arduino-mcu) ##
 
-## [Requirements     ](#requirements) ##
+### [Requirements     ](#requirements) ##
 
-## [Methodology     ](#methodology) ##
+### [Methodology     ](#methodology) ##
 
 ## [Part B - RTOS with a Binary Counter ](#part-b---rtos-with-a-binary-counter) ##
 
-## [Requirements     ](#requirements) ##
+### [Requirements     ](#requirements) ##
 
-## [Methodology     ](#methodology) ##
+### [Methodology     ](#methodology) ##
 
 ## [Features Wish List     ](#features-wish-list) ##
 
