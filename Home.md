@@ -23,7 +23,6 @@ The following generalised excerpts were taken from the requirements document:
 
 
 ## Part A: Simple RTOS (Program 1)
-![Part A - Designed and Implemented Circuits](https://github.com/bizkiwi/rtos/blob/main/docs/rtos-part-a-designed-and-implemented-circuits.jpg)
 
 ### Requirements
 The requirements document specifies a simple microcontroller program be implemented with four tasks, each of which drives a single LED output flashing at a different frequency.
@@ -37,12 +36,13 @@ The requirements document specifies a simple microcontroller program be implemen
 
 **PORTB pins RB0–RB3 are connected to the LEDs through current limiting resistors.”**
 
+![Part A - Designed and Implemented Circuits](https://github.com/bizkiwi/rtos/blob/main/docs/rtos-part-a-designed-and-implemented-circuits.jpg)
+
 ### Methodology
 ![Part A - Design Methodology](https://github.com/bizkiwi/rtos/blob/main/docs/part-a-design-methodology.jpg)
 
 
 ## Part B - RTOS with a Binary Counter (Program 2)
-![Part B - Designed and Implemented Circuits](https://github.com/bizkiwi/rtos/blob/main/docs/rtos-part-b-designed-and-implemented-circuits.jpg)
 
 ### Requirements
 **“In this slightly more complex RTOS project is undertaken, a random number between 0 and 255 is generated. Eight LEDs are connected to PORTB on the microcontroller. In addition, a push-button switch is connected to bit 0 of PORTD (RD0), and an LED is connected to bit 7 of PORTD (RD7).**
@@ -56,6 +56,8 @@ The requirements document specifies a simple microcontroller program be implemen
 The requirements document specifies a microcontroller program be implemented with three tasks. 
 
 While the Requirements Document specified use of a Messaging Queue permission was also given to instead make use of semaphores to check-in and check-out access to resources shared between program tasks. Use of semaphores was the option implemented.
+![Part B - Designed and Implemented Circuits](https://github.com/bizkiwi/rtos/blob/main/docs/rtos-part-b-designed-and-implemented-circuits.jpg)
+
 
 ### Methodology
 ![Part B - Design Methodology](https://github.com/bizkiwi/rtos/blob/main/docs/part-b-design-methodology.jpg)
@@ -132,7 +134,7 @@ https://www.youtube.com/watch?v=rYeqygKAZoM
 #### Concurrency in RTOS
 https://www.youtube.com/watch?v=iKtvNJQoCNw
 
-FREE RTOS ATmega328
+#### FREE RTOS ATmega328
 https://www.idreammicro.com/post/FreeRTOS-sur-ATmega328
 
 
