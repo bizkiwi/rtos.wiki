@@ -57,21 +57,9 @@ While the Requirements Document specified use of a Messaging Queue permission wa
 ![Part B - Design Methodology](https://github.com/bizkiwi/rtos/blob/main/docs/part-b-design-methodology.jpg)
 
 
-## Cloud Services
-N/A
-
-
-## Integrations
-N/A
-
-
 ## Features Wish List
 
 Part B could potentially be improved through substitution of the LED array with a 3 digit Binary Coded Decimal (BCD) seven segment display. This would enable the display of a more human readable integer value for the counter being displayed instead of the binary value encoded in the 8x LED output array.
-
-
-## Changes Log
-N/A
 
 
 ## Shopping List
