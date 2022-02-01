@@ -6,13 +6,13 @@
 
 ## [Requirements     ](#requirements) ##
 
-## [Part A: Simple RTOS with Arduino (Program 1)](#part-a-simple-rtos-with-arduino-program-1) ##
+## [Part A: Simple RTOS with Arduino (Program 1)  ](#part-a-simple-rtos-with-arduino-program-1) ##
 
 ### [Requirements     ](#requirements) ##
 
 ### [Methodology     ](#methodology) ##
 
-## [Part B: RTOS with Binary Counter (Program 2)](#part-b-rtos-with-binary-counter-program-2) ##
+## [Part B: RTOS with Binary Counter (Program 2)  ](#part-b-rtos-with-binary-counter-program-2) ##
 
 ### [Requirements     ](#requirements) ##
 
