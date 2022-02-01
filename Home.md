@@ -12,20 +12,21 @@ The objective of this assignment is to learn to implement code for microcontroll
 
 
 ## Requirements
-**"Use a RTOS to implement the following programs, the choice of MCU and RTOS is left for the student to decide upon, available are the Arduino DUE (Arm7 cortex M3), PIC16f and 18F series MCUs and Arduino UNO (AVR328)."**
+"Use a RTOS to implement the following programs, the choice of MCU and RTOS is left for the student to decide upon, available are the Arduino DUE (Arm7 cortex M3), PIC16f and 18F series MCUs and Arduino UNO (AVR328)."
 
 
 ## Part A: Simple RTOS with Arduino (Program 1)
 
 ### Requirements
 A simple microcontroller program must be implemented with four tasks, each of which drives a single LED output flashing at a different frequency.
-**"Four LEDs are connected to the lower half of PORTB on the microcontroller.**
-**The software consists of four tasks, where each task flashes an LED at a different rate:**
-**task_B0, flashes the LED connected to port RB0 at a rate of 250ms.**
-**task_B1, flashes the LED connected to port RB1 at a rate of 500ms.**
-**task_B2, flashes the LED connected to port RB2 once a second.**
-**task_B3, flashes the LED connected to port RB3 once every two seconds.**
-**PORTB pins RB0–RB3 are connected to the LEDs through current limiting resistors."**
+Four LEDs are connected to the lower half of PORTB on the microcontroller.
+
+"The software consists of four tasks, where each task flashes an LED at a different rate:
+* task_B0, flashes the LED connected to port RB0 at a rate of 250ms.
+* task_B1, flashes the LED connected to port RB1 at a rate of 500ms.
+* task_B2, flashes the LED connected to port RB2 once a second.
+* task_B3, flashes the LED connected to port RB3 once every two seconds.
+* PORTB pins RB0–RB3 are connected to the LEDs through current limiting resistors."
 
 ![Part A - Designed and Implemented Circuits](https://github.com/bizkiwi/rtos/blob/main/docs/rtos-part-a-designed-and-implemented-circuits.jpg)
 
@@ -38,11 +39,11 @@ A simple microcontroller program must be implemented with four tasks, each of wh
 ### Requirements
 A microcontroller program must be implemented with three tasks. 
 
-**"In this slightly more complex RTOS project a random number between 0 and 255 is generated. Eight LEDs are connected to PORTB on the microcontroller. In addition, a push-button switch is connected to bit 0 of PORTD (RD0), and an LED is connected to bit 7 of PORTD (RD7).**
-**Three tasks are used in this project: Live, Generator, and Display.**
-**_Task Live runs every 200ms and flashes the LED on port pin RD7 to indicate that the system is working.**
-**_Task Generator increments a variable from 0 to 255 continuously and checks the status of the push-button switch. When the push-button switch is pressed, the value of the current count is sent to task Display using a messaging queue.**
-**_Task Display reads the number from the message queue and sends the received byte to the LEDs connected to PORTB. Thus, the LEDs display a random pattern every time the push button is pressed. The microcontroller is operated from a 20MHz crystal."**
+"In this slightly more complex RTOS project a random number between 0 and 255 is generated. Eight LEDs are connected to PORTB on the microcontroller. In addition, a push-button switch is connected to bit 0 of PORTD (RD0), and an LED is connected to bit 7 of PORTD (RD7).
+Three tasks are used in this project: Live, Generator, and Display:
+* _Task Live runs every 200ms and flashes the LED on port pin RD7 to indicate that the system is working.
+* _Task Generator increments a variable from 0 to 255 continuously and checks the status of the push-button switch. When the push-button switch is pressed, the value of the current count is sent to task Display using a messaging queue.
+* _Task Display reads the number from the message queue and sends the received byte to the LEDs connected to PORTB. Thus, the LEDs display a random pattern every time the push button is pressed. The microcontroller is operated from a 20MHz crystal."
 
 While the Requirements Document specified use of a Messaging Queue permission was also given to instead make use of semaphores to check-in and check-out access to resources shared between program tasks. Use of semaphores was the option implemented.
 ![Part B - Designed and Implemented Circuits](https://github.com/bizkiwi/rtos/blob/main/docs/rtos-part-b-designed-and-implemented-circuits.jpg)
@@ -84,14 +85,14 @@ By writing binary counter values to the Serial Monitor these were able to be che
 
 ## Conclusion
 
-**Part A involved implementation of a very simple RTOS program for flashing four different LED outputs connected to an Arduino UNO R3 microcontroller.
+Part A involved implementation of a very simple RTOS program for flashing four different LED outputs connected to an Arduino UNO R3 microcontroller.
 
-Part B involved implementation of a more advanced program featuring:**
-1. A rolling 8-bit binary counter.
-2. Writing of binary counter values to a global variable.
-3. Use of MutEx semaphores for check-in and check-out access to the global variable.
-4. Writing of the binary counter values to an 8x LED output array.
-5. Freeze / hold of displayed LED output statuses when button is held down.
+Part B involved implementation of a more advanced program featuring:
+* A rolling 8-bit binary counter.
+* Writing of binary counter values to a global variable.
+* Use of MutEx semaphores for check-in and check-out access to the global variable.
+* Writing of the binary counter values to an 8x LED output array.
+* Freeze / hold of displayed LED output statuses when button is held down.
 
 Implementation of Part B in particular proved to be a very helpful exercise. This is because it became immediately clear how the use of RTOS tasks and semaphores would have been useful in past microcontroller projects as well as how helpful their usage is likely to be in future projects.
 
@@ -115,7 +116,6 @@ Implementation of Part B in particular proved to be a very helpful exercise. Thi
 
 ## References
 **While this wiki provides a project summary, the complete original documentation is available in Adobe PDF format below:**
-
 **[RTOS Project Report](https://drive.google.com/file/d/14ZFwCNhBzzik-5bx3LoX8vmQM9fYL0un/view?usp=sharing)** (~8MB PDF, 21 pages)
 
 
