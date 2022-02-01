@@ -8,10 +8,19 @@ The objective of this assignment is to learn to implement code for microcontroll
 * Part B implements a RTOS with a Binary Counter.
 
 
+## Motivation
+
+
 ## Requirements
 
 The following generalised excerpts were taken from the requirements document:
 **“Use a RTOS to implement the following programs, the choice of MCU and RTOS is left for the student to decide upon, available are the Arduino DUE (Arm7 cortex M3), PIC16f and 18F series MCUs and Arduino UNO (AVR328).”**
+
+
+## Research
+
+
+## Methodology
 
 
 ### Part A: Simple RTOS (Program 1)
@@ -80,7 +89,7 @@ Part B could potentially be improved through substitution of the LED array with 
 N/A
 
 
-## Parts List
+## Shopping List
 **The following items are required to complete Part A and Part B of this project:**
 * PC
 * Arduino UNO R3 or compatible clone
