@@ -6,21 +6,21 @@
 
 ## [Requirements     ](#requirements) ##
 
-## [Research     ](#research) ##
-
 ## [Methodology     ](#methodology) ##
 
 ## [Part A - RTOS with an Arduino MCU ](#part-a---rtos-with-an-arduino-mcu) ##
 
+## [Requirements     ](#requirements) ##
+
+## [Methodology     ](#methodology) ##
+
 ## [Part B - RTOS with a Binary Counter ](#part-b---rtos-with-a-binary-counter) ##
 
-## [Cloud Services     ](#cloud-services) ##
+## [Requirements     ](#requirements) ##
 
-## [Integrations     ](#integrations) ##
+## [Methodology     ](#methodology) ##
 
 ## [Features Wish List     ](#features-wish-list) ##
-
-## [Changes Log     ](#changes-log) ##
 
 ## [Shopping List     ](#shopping-list) ##
 
