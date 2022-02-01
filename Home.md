@@ -91,33 +91,27 @@ By writing binary counter values to the Serial Monitor these were able to be che
 
 **Part A involved implementation of a very simple RTOS program for flashing four different LED outputs connected to an Arduino UNO R3 microcontroller.
 
-Part B involved implementation of a more advanced program featuring:
+Part B involved implementation of a more advanced program featuring:**
 1. A rolling 8-bit binary counter.
 2. Writing of binary counter values to a global variable.
 3. Use of MutEx semaphores for check-in and check-out access to the global variable.
 4. Writing of the binary counter values to an 8x LED output array.
 5. Freeze / hold of displayed LED output statuses when button is held down.
 
-Implementation of Part B in particular proved to be a very helpful exercise. This is because it became immediately clear how the use of RTOS tasks and semaphores would have been useful in past microcontroller projects as well as how helpful their usage is likely to be in future projects.**
+Implementation of Part B in particular proved to be a very helpful exercise. This is because it became immediately clear how the use of RTOS tasks and semaphores would have been useful in past microcontroller projects as well as how helpful their usage is likely to be in future projects.
 
 
 ## Resources
-**Additional resources about RTOS for further study:**
+###More content on RTOS:
+#### Using a RTOS - https://www.youtube.com/watch?v=bOFMXuoc5kE
 
-#### Using a RTOS
-https://www.youtube.com/watch?v=bOFMXuoc5kE
+#### What is a RTOS and how do we use it? - https://www.youtube.com/watch?v=oWmTJdYYRTg
 
-#### What is a RTOS and how do we use it?
-https://www.youtube.com/watch?v=oWmTJdYYRTg
+#### Microchip explanation of pre-emption in RTOS - https://www.youtube.com/watch?v=rYeqygKAZoM
 
-#### Microchip explanation of pre-emption in RTOS
-https://www.youtube.com/watch?v=rYeqygKAZoM
+#### Concurrency in RTOS - https://www.youtube.com/watch?v=iKtvNJQoCNw
 
-#### Concurrency in RTOS
-https://www.youtube.com/watch?v=iKtvNJQoCNw
-
-#### FREE RTOS ATmega328
-https://www.idreammicro.com/post/FreeRTOS-sur-ATmega328
+#### FREE RTOS ATmega328 - https://www.idreammicro.com/post/FreeRTOS-sur-ATmega328
 
 
 ## List of Figures
