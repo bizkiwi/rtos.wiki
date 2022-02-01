@@ -16,13 +16,7 @@ The following generalised excerpts were taken from the requirements document:
 **“Use a RTOS to implement the following programs, the choice of MCU and RTOS is left for the student to decide upon, available are the Arduino DUE (Arm7 cortex M3), PIC16f and 18F series MCUs and Arduino UNO (AVR328).”**
 
 
-## Research
-
-
-## Methodology
-
-
-## Part A: Simple RTOS (Program 1)
+## Part A: Simple RTOS with Arduino (Program 1)
 
 ### Requirements
 The requirements document specifies a simple microcontroller program be implemented with four tasks, each of which drives a single LED output flashing at a different frequency.
@@ -95,7 +89,7 @@ N/A
 
 ## Getting Started
 
-Before starting, read the original **[Project Report](https://drive.google.com/file/d/14ZFwCNhBzzik-5bx3LoX8vmQM9fYL0un/view?usp=sharing)** to access more complete documentation than this Wiki otherwise provides.
+Before starting, please read the original **[Project Report](https://drive.google.com/file/d/14ZFwCNhBzzik-5bx3LoX8vmQM9fYL0un/view?usp=sharing)** to access more complete documentation than this Wiki otherwise provides.
 
 
 ## Testing
