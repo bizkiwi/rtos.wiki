@@ -102,7 +102,7 @@ Implementation of Part B in particular proved to be a very helpful exercise. Thi
 
 
 ## Resources
-###More content on RTOS:
+
 #### Using a RTOS - https://www.youtube.com/watch?v=bOFMXuoc5kE
 
 #### What is a RTOS and how do we use it? - https://www.youtube.com/watch?v=oWmTJdYYRTg
