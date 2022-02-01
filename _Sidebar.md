@@ -6,7 +6,7 @@
 
 ## [Requirements     ](#requirements) ##
 
-## [Part A: Simple RTOS with Arduino (Program 1)](#part-a-rtos-with-arduino-program-1) ##
+## [Part A: Simple RTOS with Arduino (Program 1)](#part-a-simple-rtos-with-arduino-program-1) ##
 
 ### [Requirements     ](#requirements) ##
 
