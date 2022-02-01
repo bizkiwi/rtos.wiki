@@ -6,13 +6,13 @@
 
 ## [Requirements     ](#requirements) ##
 
-## [Part A - RTOS with an Arduino MCU ](#part-a---rtos-with-an-arduino-mcu) ##
+## [Part A - RTOS with Arduino MCU (Program 1)](#part-a---rtos-with-an-arduino-mcu) ##
 
 ### [Requirements     ](#requirements) ##
 
 ### [Methodology     ](#methodology) ##
 
-## [Part B - RTOS with a Binary Counter ](#part-b---rtos-with-a-binary-counter) ##
+## [Part B - RTOS with Binary Counter (Program 2)](#part-b---rtos-with-a-binary-counter) ##
 
 ### [Requirements     ](#requirements) ##
 
