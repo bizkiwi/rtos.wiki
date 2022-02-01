@@ -128,3 +128,10 @@ https://www.idreammicro.com/post/FreeRTOS-sur-ATmega328
 **While this wiki provides a project summary, the complete original documentation is available in Adobe PDF format below:**
 
 **[Project Report](https://drive.google.com/file/d/14ZFwCNhBzzik-5bx3LoX8vmQM9fYL0un/view?usp=sharing)** (~8MB PDF, 21 pages)
+
+
+## Appendices
+
+### Appendix A: Source Code
+#### [rtos.ino](https://github.com/bizkiwi/rtos/blob/main/rtos.ino) (Arduino)
+#### [rtos-with-binary-counter.ino](https://github.com/bizkiwi/rtos/blob/main/rtos-with-binary-counter.ino) (Arduino)
