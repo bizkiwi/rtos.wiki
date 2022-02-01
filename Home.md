@@ -132,6 +132,6 @@ https://www.idreammicro.com/post/FreeRTOS-sur-ATmega328
 
 ## Appendices
 
-### Appendix A: Source Code
+### Appendix A: Arduino Files
 #### [Part A: rtos.ino](https://github.com/bizkiwi/rtos/blob/main/rtos.ino) (Arduino)
 #### [Part B: rtos-with-binary-counter.ino](https://github.com/bizkiwi/rtos/blob/main/rtos-with-binary-counter.ino) (Arduino)
