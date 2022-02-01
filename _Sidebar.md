@@ -6,8 +6,6 @@
 
 ## [Requirements     ](#requirements) ##
 
-## [Methodology     ](#methodology) ##
-
 ## [Part A - RTOS with an Arduino MCU ](#part-a---rtos-with-an-arduino-mcu) ##
 
 ### [Requirements     ](#requirements) ##
