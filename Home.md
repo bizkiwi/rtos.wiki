@@ -12,8 +12,8 @@ The objective of this assignment is to learn to implement code for microcontroll
 
 
 ## Requirements
-The following generalised excerpts were taken from the requirements document:
-**“Use a RTOS to implement the following programs, the choice of MCU and RTOS is left for the student to decide upon, available are the Arduino DUE (Arm7 cortex M3), PIC16f and 18F series MCUs and Arduino UNO (AVR328).”**
+**The following generalised excerpts were taken from the requirements document:
+“Use a RTOS to implement the following programs, the choice of MCU and RTOS is left for the student to decide upon, available are the Arduino DUE (Arm7 cortex M3), PIC16f and 18F series MCUs and Arduino UNO (AVR328).”**
 
 
 ## Part A: Simple RTOS with Arduino (Program 1)
@@ -77,7 +77,7 @@ Part B could potentially be improved through substitution of the LED array with 
 
 ## Getting Started
 
-Before starting, please read the original **[Project Report](https://drive.google.com/file/d/14ZFwCNhBzzik-5bx3LoX8vmQM9fYL0un/view?usp=sharing)** to access more complete documentation than this Wiki otherwise provides.
+**Before starting, please read the original [Project Report](https://drive.google.com/file/d/14ZFwCNhBzzik-5bx3LoX8vmQM9fYL0un/view?usp=sharing) to access more complete documentation than this Wiki otherwise provides.**
 
 
 ## Testing
@@ -89,7 +89,7 @@ By writing binary counter values to the Serial Monitor these were able to be che
 
 ## Conclusion
 
-Part A involved implementation of a very simple RTOS program for flashing four different LED outputs connected to an Arduino UNO R3 microcontroller.
+**Part A involved implementation of a very simple RTOS program for flashing four different LED outputs connected to an Arduino UNO R3 microcontroller.
 
 Part B involved implementation of a more advanced program featuring:
 1. A rolling 8-bit binary counter.
@@ -98,7 +98,7 @@ Part B involved implementation of a more advanced program featuring:
 4. Writing of the binary counter values to an 8x LED output array.
 5. Freeze / hold of displayed LED output statuses when button is held down.
 
-Implementation of Part B in particular proved to be a very helpful exercise. This is because it became immediately clear how the use of RTOS tasks and semaphores would have been useful in past microcontroller projects as well as how helpful their usage is likely to be in future projects.
+Implementation of Part B in particular proved to be a very helpful exercise. This is because it became immediately clear how the use of RTOS tasks and semaphores would have been useful in past microcontroller projects as well as how helpful their usage is likely to be in future projects.**
 
 
 ## Resources
@@ -127,7 +127,7 @@ https://www.idreammicro.com/post/FreeRTOS-sur-ATmega328
 ## References
 **While this wiki provides a project summary, the complete original documentation is available in Adobe PDF format below:**
 
-**[Project Report](https://drive.google.com/file/d/14ZFwCNhBzzik-5bx3LoX8vmQM9fYL0un/view?usp=sharing)** (~8MB PDF, 21 pages)
+**[RTOS Project Report](https://drive.google.com/file/d/14ZFwCNhBzzik-5bx3LoX8vmQM9fYL0un/view?usp=sharing)** (~8MB PDF, 21 pages)
 
 
 ## Appendices
