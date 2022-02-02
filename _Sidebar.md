@@ -18,19 +18,19 @@
 
 ### [Methodology     ](#methodology) ##
 
-## [Features Wish List     ](#features-wish-list) ##
+## [Wish List     ](#wish-list) ##
 
 ## [Shopping List     ](#shopping-list) ##
 
-## [Getting Started     ](#getting-started) ##
+## [Starting List     ](#starting-list) ##
 
-## [Testing     ](#testing) ##
+## [Testing List     ](#testing-list) ##
 
 ## [Conclusion     ](#conclusion) ##
 
 ## [Resources     ](#resources) ##
 
-## [List of Figures     ](#list-of-figures) ##
+## [Figures     ](#figures) ##
 
 ## [References     ](#references) ##
 
